@@ -1,49 +1,72 @@
 ```js
 {
   entities: {
-    chirps: {
+    stocks: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
-        likerIds: [11, 25]
+        ticker_symbol: 'AAPL'
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
-        likerIds: []
+        ticker_symbol: 'TSLA'
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
-        likerIds: [25]
+        ticker_symbol: 'GPRO'
       }
     },
     users: {
       11: {
         id: 11,
-        username: "blue_macaw",
-        authoredChirpIds: [1, 3],
-        likedChirpIds: [1],
+        username: "Yoni_Bear",
+        buying_power: 1035.26,
         
       },
       25: {
         id: 25,
-        username: "blue_toucan",
-        authoredChirpIds: [2],
-        likedChirpIds: [1, 3],
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+        username: "peaceyodudes",
+        buying_power: 307.20,
+      }
+    },
+
+    watch_list: {
+      11: {
+        id: 11,
+        user_id: 11,
+        stock_id: 3,
+      },
+
+      25: {
+        id: 25,
+        user_id: 25,
+        stock_id: 2,
       }
     }
+
+    portfolio: {
+      12: {
+        id: 12
+        user_id: 11,
+        stock_id: 3,
+        shares: 5.3
+      },
+
+      15: {
+        id: 15,
+        user_id: 25,
+        stock_id: 2,
+        shares: 70.5
+      }
+    }
+  }
   },
   ui: {
     loading: true/false
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    purchaseForm: ["Insufficient Buying Power"],
+    sellingForm: ["Insufficient Shares"],
   },
   session: { currentUserId: 25 }
 }
