@@ -42,3 +42,16 @@
 | `updated_at` | datetime | not null |
 * index on `user_id, unique: true`
 * index on `stock_id, unique: true`
+
+## **`transaction_history`** (joins table)
+| `column_name` | datatype | details |
+| -------------  | ------------- | ----- |
+| `id` | integer | not null, primary key |
+| `user_id`| integer | not null, unique |
+| `stock_id`| integer | not null, unique |
+| `transaction_difference` | float | not null | 
+| `buy_date` | datetime | not null |
+| `sell_date` | datetime | not null |
+
+* index on `user_id, unique: true`
+* index on `stock_id, unique: true`
