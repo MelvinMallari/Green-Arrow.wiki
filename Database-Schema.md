@@ -1,6 +1,6 @@
 # Database Schema
 
-## users
+## `**users**`
 | `column_name` | datatype | details |
 | -------------  | ------------- | ----- |
 | `id` | integer | not null, primary key |
@@ -14,13 +14,13 @@
 * index on `username, unique: true`
 * index on `session_token, unique: true`
 
-## stocks
+## `**stocks**`
 | `column_name` | datatype | details |
 | -------------  | ------------- | ----- |
 | `id` | integer | not null, primary key |
 | `ticker_symbol`| string | not null, foreign_key, unique |
 
-## watchList (joins table)
+## `**watchList**` (joins table)
 | `column_name` | datatype | details |
 | -------------  | ------------- | ----- |
 | `id` | integer | not null, primary key |
@@ -32,7 +32,7 @@
 * index on `user_id, unique: true`
 * index on `stock_id, unique: true`
 
-## portfolio (joins table)
+## `**portfolio**` (joins table)
 | `column_name` | datatype | details |
 | -------------  | ------------- | ----- |
 | `id` | integer | not null, primary key |
