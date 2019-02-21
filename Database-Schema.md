@@ -20,7 +20,7 @@
 | `id` | integer | not null, primary key |
 | `ticker_symbol`| string | not null, foreign_key, unique |
 
-## **`watchList`** (joins table)
+## **`watchlist`** (joins table)
 | `column_name` | datatype | details |
 | -------------  | ------------- | ----- |
 | `id` | integer | not null, primary key |
