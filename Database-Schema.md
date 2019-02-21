@@ -3,36 +3,43 @@
 ## users
 | `column_name` | datatype | details |
 | -------------  | ------------- | ----- |
-| `id` | `int`| not null, primary key |
-| `username`| `string` | not null, unique |
-| `email`| `string` | not null, unique |
-| `password_digest` | `string` | not null |
-| `session_token` |`string` | not null, indexed, unique |
-| `created_at` | `datetime` | not null |
-| `updated_at` | `datetime` | not null |
-
-
+| `id` | integer | not null, primary key |
+| `username`| string | not null, unique |
+| `email`| string | not null, unique |
+| `password_digest` | string | not null |
+| `session_token` |string | not null, indexed, unique |
+| `buying_power` | integer | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+* index on `username, unique: true`
+* index on `session_token, unique: true`
 
 ## stocks
 | `column_name` | datatype | details |
 | -------------  | ------------- | ----- |
-| `id` | `int`| not null, primary key |
-| `ticker_symbol`| `string` | not null, foreign_key, unique |
+| `id` | integer | not null, primary key |
+| `ticker_symbol`| string | not null, foreign_key, unique |
 
 ## watchList (joins table)
 | `column_name` | datatype | details |
 | -------------  | ------------- | ----- |
-| `id` | `int`| not null, primary key |
-| `user_id`| `int` | not null, unique |
-| `stock_id`| `int` | not null, unique |
-| `created_at` | `datetime` | not null |
-| `updated_at` | `datetime` | not null |
+| `id` | integer | not null, primary key |
+| `user_id`| integer | not null, unique |
+| `stock_id`| integer | not null, unique |
+| `shares` | integer | not null | 
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+* index on `user_id, unique: true`
+* index on `stock_id, unique: true`
 
 ## portfolio (joins table)
 | `column_name` | datatype | details |
 | -------------  | ------------- | ----- |
-| `id` | `int`| not null, primary key |
-| `user_id`| `int` | not null, unique |
-| `stock_id`| `int` | not null, unique |
-| `created_at` | `datetime` | not null |
-| `updated_at` | `datetime` | not null |
+| `id` | integer | not null, primary key |
+| `user_id`| integer | not null, unique |
+| `stock_id`| integer | not null, unique |
+| `shares` | float | not null | 
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+* index on `user_id, unique: true`
+* index on `stock_id, unique: true`
