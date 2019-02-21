@@ -20,7 +20,7 @@
 | `id` | integer | not null, primary key |
 | `ticker_symbol`| string | not null, foreign_key, unique |
 
-## **`watchlist`** (joins table)
+## **`watch_lists`** (joins table)
 | `column_name` | datatype | details |
 | -------------  | ------------- | ----- |
 | `id` | integer | not null, primary key |
@@ -32,7 +32,7 @@
 * index on `user_id, unique: true`
 * index on `stock_id, unique: true`
 
-## **`portfolio`** (joins table)
+## **`portfolios`** (joins table)
 | `column_name` | datatype | details |
 | -------------  | ------------- | ----- |
 | `id` | integer | not null, primary key |
