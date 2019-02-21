@@ -26,7 +26,6 @@
 | `id` | integer | not null, primary key |
 | `user_id`| integer | not null, unique |
 | `stock_id`| integer | not null, unique |
-| `shares` | integer | not null | 
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * index on `user_id, unique: true`
