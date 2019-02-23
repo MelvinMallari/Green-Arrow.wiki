@@ -11,11 +11,11 @@
 
 ### 4. Build Individual Stock Page  (2 days: [2/27-2/28])
  * Chart showing price fluctuation 
-  * 1D, 1W, 1M, 3M, 1Y, 5Y intervals
+    * 1D, 1W, 1M, 3M, 1Y, 5Y intervals
  * About information
-  * Introduction, CEO, Employees, HQ, Founded, Market Cap, PE Ratio, Dividend Yield, Average Vol
+    * Introduction, CEO, Employees, HQ, Founded, Market Cap, PE Ratio, Dividend Yield, Average Vol
  * News
-  * Curated news articles about relevant company
+    * Curated news articles about relevant company
  * Adequate Styling
 
 
