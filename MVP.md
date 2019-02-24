@@ -24,10 +24,12 @@
    * Recent News
  * Side bar detailing curated stocks and portfolio
    * Sidebar lists individual stocks which route to stock show page, enabling purchasing
+ * Adequate styling
 
 ### 6. Watch Lists (1 day: [3/3]-2019)
  * Users can add / remove stocks on a watch list
  * Watch list displayed on home page side bar when logged in 
+ * Adequate styling
 
 ### 7. Search (1 day: [3/4]-2019)
  * Users can search for stock with ticker symbol and name
