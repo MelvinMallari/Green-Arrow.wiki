@@ -58,22 +58,26 @@
         stockId: 1,
         userId: 11,
         share_price: 172.97,
-        share_amount: 11,
+        share_differential: 11,
+        transaction_date: 1997-07-16T19:20:30.45+01:00,
+
       },
 
       2: {
         id: 2,
         stockId: 2,
         userId: 1,
-        price: 294.71,
-        num_shares: 2,
+        share_price: 294.71,
+        share_differential: 2,
+        transaction_date: 1997-07-16T19:20:30.45+01:00,
       },
       3: {
         id: 3,
         stockId: 2,
         userId: 2,
-        price: 115.25,
-        num_shares: 8,
+        share_price: 115.25,
+        share_differential: -4,
+        transaction_date: 1997-07-16T19:20:30.45+01:00,
       }
     },
 
