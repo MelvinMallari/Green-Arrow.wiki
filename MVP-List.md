@@ -9,7 +9,15 @@
 ### 3. Seed Stock Database (0.5 day: [2/27]-2019)
  * Seed database with stocks
 
-### 4. Build Individual Stock Page  (2 days: [2/27-2/28]-2019)
+### 4.Dashboard & Portfolio (2 days: [2/27-2/28]-2019)
+ * Dashboard features:
+   * Chart visualizing portfolio performance
+   * Recent News
+ * Side bar detailing curated stocks and portfolio
+   * Sidebar lists individual stocks which route to stock show page, enabling purchasing
+ * Adequate styling
+
+### 5. Build Individual Stock Page  (2 days: [3/1-3/2]-2019)
  * Chart showing price fluctuation 
     * 1D, 1W, 1M, 3M, 1Y, 5Y intervals
  * About information
@@ -17,14 +25,6 @@
  * News
     * Curated news articles about relevant company
  * Adequate Styling
-
-### 5.Dashboard & Portfolio (2 days: [3/1-3/2]-2019)
- * Dashboard features:
-   * Chart visualizing portfolio performance
-   * Recent News
- * Side bar detailing curated stocks and portfolio
-   * Sidebar lists individual stocks which route to stock show page, enabling purchasing
- * Adequate styling
 
 ### 6. Watch Lists (1 day: [3/3]-2019)
  * Users can add / remove stocks on a watch list
