@@ -13,30 +13,30 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `/` - `loggedOut`
   * `Splash`
 * `/` - `loggedIn`
-  * `portfolioChart`
-  * `newsIndex`
-    * `newsIndexItem`
-  * `stockIndexList`
-    * `stockIndexItem`
-  * `watchIndexList`
-    * `watchIndexItem`
-  * `portfolioIndexList`
-    * `portfolioIndexItem`
+  * `PortfolioChart`
+  * `NewsIndex`
+    * `NewsIndexItem`
+  * `StockIndexList`
+    *u `StockIndexItem`
+  * `WatchIndexList`
+    * `WatchIndexItem`
+  * `PortfolioIndexList`
+    * `PortfolioIndexItem`
 * `/login` 
   * `SessionForm`
 * `/signup`
   * `SessionForm`
 * `/stocks/:symbol`
-  * `stockChart`
-  * `stockIntro`
-  * `stockSidebar`
-    * `stockBuy`
-    * `stockSell`
-  * `stockNewsIndex`
-    * `stockNewsIndexItem`
+  * `StockChart`
+  * `StockIntro`
+  * `StockSidebar`
+    * `StockBuy`
+    * `StockSell`
+  * `StockNewsIndex`
+    * `StockNewsIndexItem`
 
 ### BONUS
 
 * `/stocks/:account`
-  * `valueDistribution`
-  * `shareDistribution`
+  * `ValueDistribution`
+  * `ShareDistribution`
