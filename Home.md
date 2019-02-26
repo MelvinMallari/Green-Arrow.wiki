@@ -1,5 +1,5 @@
 # Green Arrow Design Documents
-Welcome. Feel free to look around:
+Welcome to Green Arrow, a clone of Robinhood. 
 * [[Backend Routes|Backend Routes]]
 * [[Database Schema|Database Schema]]
 * [[Frontend Routes|Frontend Routes]]
