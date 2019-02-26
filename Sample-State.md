@@ -43,12 +43,12 @@
       11: {
         id: 11,
         username: "Yoni_Bear",
-        buying_power: 1035.26,
+        buyingPower: 1035.26,
       },
       25: {
         id: 25,
         username: "peaceyodudes",
-        buying_power: 307.20,
+        buyingPower: 307.20,
       }
     },
 
@@ -57,9 +57,9 @@
         id: 1,
         stockId: 1,
         userId: 11,
-        share_price: 172.97,
-        share_differential: 11,
-        transaction_date: 1997-07-16T19:20:30.45+01:00,
+        sharePrice: 172.97,
+        shareDifferential: 11,
+        transactionDate: 1997-07-16T19:20:30.45+01:00,
 
       },
 
@@ -67,46 +67,46 @@
         id: 2,
         stockId: 2,
         userId: 1,
-        share_price: 294.71,
-        share_differential: 2,
-        transaction_date: 1997-07-16T19:20:30.45+01:00,
+        sharePrice: 294.71,
+        shareDifferential: 2,
+        transactionDate: 1997-07-16T19:20:30.45+01:00,
       },
       3: {
         id: 3,
         stockId: 2,
         userId: 2,
-        share_price: 115.25,
-        share_differential: -4,
-        transaction_date: 1997-07-16T19:20:30.45+01:00,
+        sharePrice: 115.25,
+        shareDifferential: -4,
+        transactionDate: 1997-07-16T19:20:30.45+01:00,
       }
     },
 
     watch_list: {
       11: {
         id: 11,
-        user_id: 11,
-        stock_id: 3,
+        userId: 11,
+        stockId: 3,
       },
 
       25: {
         id: 25,
-        user_id: 25,
-        stock_id: 2,
+        userId: 25,
+        stockId: 2,
       }
     }
 
     portfolio: {
       12: {
         id: 12
-        user_id: 11,
-        stock_id: 3,
+        userId: 11,
+        stockId: 3,
         shares: 5.3
       },
 
       15: {
         id: 15,
-        user_id: 25,
-        stock_id: 2,
+        userId: 25,
+        stockId: 2,
         shares: 70.5
       }
     }
