@@ -17,7 +17,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `NewsIndex`
     * `NewsIndexItem`
   * `StockIndexList`
-    *u `StockIndexItem`
+    * `StockIndexItem`
   * `WatchIndexList`
     * `WatchIndexItem`
   * `PortfolioIndexList`
