@@ -17,10 +17,10 @@
 * `GET /api/stocks/:name` - returns a stock given ticker symbol
 
 **`portfolios`**
-* `GET /api/portfolios/:userId` - returns a user's portfolio
-* `POST /api/portfolios/:userId` - adds to a user's portfolio
+* `GET /api/portfolios/:user_id` - returns a user's portfolio
+* `POST /api/portfolios/:user_id` - adds to a user's portfolio
 
 **`watchList`**
-* `GET /api/watchLists/` - returns a user's portfolio
-* `POST /api/watchLists/:stockId` - adds a stock to a user's portfolio
-* `DELETE /api/watchLists/:stockId` - deletes a stock to a user's portfolio
+* `GET /api/watchLists/` - returns a user's watchlist
+* `POST /api/watchLists/:stock_id` - adds a stock to a user's watchlist
+* `DELETE /api/watchLists/:stock_id` - deletes a stock to a user's watchlist
