@@ -7,6 +7,7 @@
         companyName: 'Apple Inc.',
         symbol: 'AAPL',
         ceo: "Timothy D. Cook",
+        description: "Apple....."
         exchange: "Nasdaq Global Select",
         hqLocation: 'Cupertino, California',
         marketCap: 760334287200,
@@ -19,6 +20,7 @@
         companyName: 'Tesla, Inc.',
         symbol: 'TSLA',
         ceo: "Elon Musk",
+        description: "Apple....."
         exchange: "Nasdaq Global Select",
         hqLocation: 'Palo Alto, California',
         marketCap: 50900000000,
@@ -31,6 +33,7 @@
         companyName: 'Disney',
         symbol: 'AAPL',
         ceo: "Robert A. Iger",
+        description: "Apple....."
         exchange: "Nasdaq Global Select",
         hqLocation: 'Burbank, California',
         marketCap: 172880000000,
