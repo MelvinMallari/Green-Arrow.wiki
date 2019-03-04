@@ -84,7 +84,7 @@
       }
     },
 
-    watch_list: {
+    watchList: {
       11: {
         id: 11,
         userId: 11,
