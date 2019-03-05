@@ -16,9 +16,14 @@
 * `GET /api/stocks/:symbol` - returns a stock given ticker symbol
 * `GET /api/stocks/:name` - returns a stock given ticker symbol
 
+**`transactions`**
+* `GET /api/transactions/` - returns current user's transactions
+* `GET /api/transactions/:id` - returns a specific transaction
+* `POST /api/transaction/` - adds to current user's transactions
+
 **`portfolios`**
-* `GET /api/portfolios/:user_id` - returns a user's portfolio
-* `POST /api/portfolios/:user_id` - adds to a user's portfolio
+* `GET /api/portfolios/` - returns current user's portfolio
+* `POST /api/portfolios/` - adds to current user's portfolio
 
 **`watchList`**
 * `GET /api/watchLists/` - returns a user's watchlist
