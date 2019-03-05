@@ -54,11 +54,9 @@
 | `id` | integer | not null, primary key |
 | `user_id`| integer | not null, unique |
 | `stock_id`| integer | not null, unique |
-| `transaction_type` | string | not null |
-| `share_amount` | integer | not null |
+| `share_difference` | integer | not null |
 | `share_price` | float | not null |
-| `buy_date` | datetime | not null |
-| `sell_date` | datetime | not null |
+| `transaction_date` | datetime | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
