@@ -48,12 +48,12 @@
 * index on `user_id, unique: true`
 * index on `stock_id, unique: true`
 
-## **`transactions`** (joins table)
+## **`transactions`**
 | `column_name` | datatype | details |
 | -------------  | ------------- | ----- |
 | `id` | integer | not null, primary key |
 | `user_id`| integer | not null, unique |
-| `stock_id`| integer | not null, unique |
+| `symbol`| string | not null, unique |
 | `share_difference` | integer | not null |
 | `share_price` | float | not null |
 | `transaction_date` | datetime | not null |
